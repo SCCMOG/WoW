@@ -1,0 +1,30 @@
+VER 3 0100000000000004 "Conc" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Consecration
+END
+VER 3 0100000000000003 "ex" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Exorcism
+END
+VER 3 0100000000000005 "HoJ" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Hammer of Justice
+END
+VER 3 0100000000000002 "hs" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Holy Strike
+END
+VER 3 0100000000000001 "judge" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast judgement
+END
