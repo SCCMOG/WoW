@@ -1,0 +1,91 @@
+VER 3 010000000000000B "boa" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Bane of Agony
+END
+VER 3 0100000000000009 "coe" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Curse of the Elements
+END
+VER 3 010000000000000C "cor" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Corruption
+END
+VER 3 010000000000000A "cow" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Curse of Weakness
+END
+VER 3 0100000000000008 "cr" "134400"
+#showtooltip Curse of Recklessness
+/cleartarget [dead][help]
+/startattack
+/cast Curse of Recklessness
+END
+VER 3 0100000000000007 "dl" "134400"
+#showtooltip Drain Life
+/cleartarget [dead][help]
+/stopcasting
+/stopattack
+/cast Drain Life
+END
+VER 3 0100000000000006 "dm" "134400"
+#showtooltip Drain Mana
+/cleartarget [dead][help]
+/stopcasting
+/stopattack
+/cast Drain Mana
+END
+VER 3 0100000000000002 "drain soul" "134400"
+#showtooltip Drain Soul
+/cast [nochanneling] Drain Soul
+END
+VER 3 0100000000000005 "ds" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/stopcasting
+/stopattack
+/cast [nochanneling:Drain Soul] Drain Soul
+END
+VER 3 0100000000000004 "imo" "134400"
+#showtooltip Immolate
+/cleartarget [dead][help]
+/startattack
+/cast Immolate
+END
+VER 3 0100000000000003 "sb" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Shadow bolt
+END
+VER 3 010000000000000D "shooty" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/castsequence reset=2 !Shoot, null
+END
+VER 3 010000000000000E "sp" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Searing Pain
+END
+VER 3 0100000000000010 "st" "136210"
+#showtooltip
+/p Soulstoning %t - if you die, you can self-resurrect!
+/use Minor Soulstone
+END
+VER 3 0100000000000001 "summon" "134400"
+#showtooltip Ritual of Summoning
+/p Summoning %t. Please click the portal!
+/cast Ritual of Summoning
+END
+VER 3 0100000000000011 "tellhs" "134400"
+/p Healthstones ready! Trade me and I'll pop one in your window.
+END
