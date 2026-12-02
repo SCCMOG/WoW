@@ -1,0 +1,90 @@
+VER 3 0000000000000006 "war-charge" "134400"
+#showtooltip Charge
+/cast [nocombat,nostance:1] Battle Stance
+/cast [nocombat] Charge
+/cast [combat,nostance:2] Defensive Stance
+/startattack
+END
+VER 3 0000000000000015 "war-cleave" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Cleave
+END
+VER 3 0000000000000016 "war-Disarm" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Disarm
+END
+VER 3 0000000000000010 "war-Hammy" "134400"
+END
+VER 3 0000000000000011 "war-hammy" "134400"
+#showtooltip Hamstring
+/cleartarget [dead][help]
+/startattack
+/cast [nostance:1] Battle Stance
+/cast Hamstring
+END
+VER 3 000000000000000F "war-HS" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Heroic Strike
+END
+VER 3 0000000000000013 "war-mb" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Mocking Blow
+END
+VER 3 000000000000000B "war-Rend" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Rend
+END
+VER 3 0000000000000005 "war-Rev" "134400"
+#showtooltip Revenge
+/cleartarget [dead][help]
+/startattack
+/cast [nostance:2] Defensive Stance
+/cast Shield Block
+/cast Revenge
+END
+VER 3 000000000000000E "war-SB" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast [nostance:2] Defensive Stance
+/cast Shield Bash
+END
+VER 3 0000000000000012 "war-SB" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Shield Block
+END
+VER 3 0000000000000004 "war-SD" "134400"
+#showtooltip
+/cast [stance:1] Defensive Stance; [stance:2] Battle Stance
+END
+VER 3 000000000000000A "war-SU" "134400"
+#showtooltip Sunder Armor
+/cleartarget [dead][help]
+/startattack
+/cast [nostance:2] Defensive Stance
+/cast Sunder Armor
+END
+VER 3 000000000000000D "war-TC" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Thunder Clap
+END
+VER 3 0000000000000017 "war-victory" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast Victory Rush
+END
