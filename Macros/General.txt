@@ -1,0 +1,39 @@
+VER 3 000000000000000C "AAA-Templ" "134400"
+#showtooltip
+/cleartarget [dead][help]
+/startattack
+/cast 
+END
+VER 3 0000000000000009 "mark-moon" "134400"
+/tm [exists, nodead] 5
+END
+VER 3 0000000000000003 "mark-skull" "255133"
+/tm [exists, nodead] 8
+END
+VER 3 0000000000000007 "pet-At" "134400"
+/petattack
+END
+VER 3 0000000000000018 "ping attack" "134400"
+/ping [@target] attack
+END
+VER 3 0000000000000019 "ping cursor" "1386548"
+/ping @cursor
+END
+VER 3 000000000000001A "ping target warn" "134400"
+/ping [@cursor] warning
+END
+VER 3 0000000000000002 "RS_MACRO" "667492"
+/targetexact Swiftmane
+END
+VER 3 000000000000001C "shooty" "134400"
+#showtooltip Shoot
+/stopcasting
+/dismount [mounted]
+/cast [@mouseover,harm,nodead][harm,nodead] !Shoot
+END
+VER 3 000000000000001B "target" "134400"
+/target Ambassador Malcin
+END
+VER 3 0000000000000014 "tsmdetroy" "136190"
+/tsm destroy
+END
